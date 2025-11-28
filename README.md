@@ -1,9 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SoftSace - Professional Software Development Website
+
+A modern, responsive website for SoftSace, a software development company. The project is built with Next.js 16, TypeScript, and Tailwind CSS with comprehensive SEO optimization.
+
+## Features
+
+- **Modern Design**: Built with Next.js 16 and Tailwind CSS for a professional, responsive design
+- **Multiple Sections**: Hero, Services, Portfolio, About, Contact, and Footer sections
+- **SEO Optimized**: Comprehensive SEO setup including meta tags, structured data, sitemap, and robots.txt
+- **Responsive Layout**: Optimized for desktop, tablet, and mobile devices
+- **Professional Branding**: Clean design with professional color scheme
+- **Fast Performance**: Optimized for speed and performance
+
+## Tech Stack
+
+- **Framework**: Next.js 16 with App Router
+- **Styling**: Tailwind CSS
+- **Language**: TypeScript
+- **Font**: Inter (Google Fonts)
+- **Icons**: Heroicons (SVG)
+- **SEO**: Structured data, meta tags, sitemap, robots.txt
+
+## SEO Features
+
+- ✅ **Meta Tags**: Comprehensive title, description, and Open Graph tags
+- ✅ **Structured Data**: JSON-LD schema markup for organization
+- ✅ **Sitemap**: XML sitemap for search engine indexing
+- ✅ **Robots.txt**: Proper crawling instructions
+- ✅ **Social Media**: Twitter and Facebook optimization
+- ✅ **Mobile Friendly**: Responsive design for all devices
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18.17 or later
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd softspace-website
+```
+
+2. Install dependencies:
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+# or
+bun install
+```
+
+3. Run the development server:
 ```bash
 npm run dev
 # or
@@ -14,23 +66,81 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser to see the website.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+softsace-website/
+├── app/
+│   ├── favicon.ico          # Custom favicon
+│   ├── globals.css          # Global styles and Tailwind imports
+│   ├── layout.tsx           # Root layout with comprehensive SEO metadata
+│   └── page.tsx             # Main homepage with structured data
+├── public/
+│   ├── logo-no-bg.png       # Company logo
+│   ├── logo.png             # Alternative logo
+│   ├── sitemap.xml          # SEO sitemap
+│   └── robots.txt           # Search engine crawling instructions
+├── .github/
+│   └── copilot-instructions.md  # Project documentation
+└── README.md                # Complete project documentation
+```
 
-## Learn More
+## Build and Deployment
 
-To learn more about Next.js, take a look at the following resources:
+### Build for Production
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Start Production Server
 
-## Deploy on Vercel
+```bash
+npm start
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Deploy on Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The easiest way to deploy this Next.js app is to use [Vercel](https://vercel.com/new):
+
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Deploy automatically
+
+## Customization
+
+### Branding
+- Replace `public/logo-no-bg.png` and `public/logo.png` with your company logos
+- Update colors in the Tailwind classes throughout the components
+- Modify the favicon in `app/favicon.ico`
+
+### Content
+- Edit the text content in `app/page.tsx`
+- Update contact information, services, and portfolio items
+- Modify the footer links and social media URLs
+
+### Styling
+- Customize the design by modifying Tailwind classes
+- Update the color scheme in `tailwind.config.ts`
+- Add custom CSS in `app/globals.css`
+
+## Services Offered
+
+- **Web Development**: Responsive websites with modern technologies
+- **App Development**: Native and cross-platform mobile applications
+- **Bot Creation**: AI-powered chatbots and automation solutions
+- **Custom Software**: Tailored software solutions for business needs
+
+## Contact
+
+For inquiries or custom development requests, please contact us at:
+- Email: info@softsace.com
+- Phone: +1 (555) 123-4567
+- Location: San Francisco, CA
+- Website: https://softsace.com
+
+## License
+
+This project is proprietary software for SoftSace.
